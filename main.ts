@@ -12,6 +12,10 @@
 // filling the field's titles. It won two scoring rounds
 // (75/75, then 73/75 over compressed variants), top in 5 of 6
 // shuffled scorings, beating the anchor set every time.
+// Provenance update 26/12: a6api gpt-6.2-sol re-score after
+// the daily quota reset confirmed the pick, 20/20/24 against
+// a best anchor of 17/17/19 (3/3), so the entry text stands
+// unchanged at 99 characters for the blind-round submit.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
